@@ -9,4 +9,7 @@ The inspiration for the SDSS which we are designing comes from real-time, real-w
 With the SDSS that we will develop in the 10 following weeks, we will tackle these problems and also identify elements which are necessary to have a working application, focusing on incorporating all types of volunteers in the disaster relief process. 
 
 ##Stakeholders
+##Input
+##Process
+##Output and goal
 
