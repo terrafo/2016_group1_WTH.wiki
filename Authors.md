@@ -1,12 +1,13 @@
-Willing to Help (WTH) was created as a product of the Geomatics Master course in TU Delft, 2016 Q2.
+##Willing to Help
+**TU Delft Msc Geomatics - GEO1005**  
+2016 Q2
 
-###Students
-Panagiotis Karydakis
 
-Kotryna Valečkaitė
+**Students**  
+Panagiotis Karydakis  
+Kotryna Valečkaitė  
+Dimitris Xenakis  
 
-Dimitris Xenakis
-
-###Supervisors
-Dr. Dipl.-Ing. Sisi Zlatanova
+**Supervisors**  
+Dr. Dipl.-Ing. Sisi Zlatanova  
 Dr. Jorge Lopes Gil
