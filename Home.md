@@ -1,1 +1,7 @@
-Welcome to the GEO1005group1 wiki!
+This is the wiki page for a QGIS 2.14 plugin, which will be developed as a part of the course GEO1005 of Master of Geomatics. The plugin will take simulated and timed data to manage and track volunteered resources in a disaster situation in the Netherlands.
+
+The basic functionalities:
+
+1. Sorting timed events
+2. Tracking volunteers and forming groups
+3. Giving instructions during event
