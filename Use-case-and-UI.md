@@ -1,5 +1,0 @@
-#Introduction and registration
-
-#Event
-
-
