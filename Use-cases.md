@@ -1,4 +1,4 @@
-##Basic notion
+##Basic structure
 The base of all use cases which will be discussed in this part will be based on a notion, that all events can be subdivided into incidents. With all incidents solved, the event can be dispersed. Since there are infinite amounts of possible combinations which can result in an event, we will handle only two events and five incidents, involving the basic functionality necessary for the SDSS to work.
 ##Events
 With our demo we will handle two event cases which are possible in the case of a severe storm:  
@@ -16,7 +16,11 @@ For the second event, the scenario we propose is that a residential area Kraling
 2. Building damage  
 3. Possible casualties 
 
-The problem of obstacles on the road has to be first registered: the route requiring the least time to solve has to be tackled first and that has to be coordinated with the choices of the emergency services. This is so that the same route would be cleared from both ends. The bloc ages should also be typified based on the level of expertise necessary: live electricity wiring on the road should only be tackled by the professional teams. Therefore, this type of task might not only involve volunteered man-hours, but also skilled man-hours and tools.   
+The problem of obstacles on the road has to be first registered: the route requiring the least time to solve has to be tackled first and that has to be coordinated with the choices of the emergency services. This is so that the same route would be cleared from both ends. The bloc ages should also be typified based on the level of expertise necessary: live electricity wiring on the road should only be tackled by the professional teams. Therefore, this type of task might not only involve volunteered man-hours, but also skilled man-hours and tools.
+
+
 The next type of incident, building damage, has to be done with high coordination, so that the people cleaning up the path would not put themselves in danger. Therefore, they should only work as a support staff and instead of micro-management through the app, they should be sent to a emergency service representative at the location, so they could be given instructions in-situ. Having professionals in nearby, means that the volunteers are less likely to exhibit reckless behavior.
-The last type of incident involves three possible tasks: performing first-aid, transporting supplies or people, supporting by providing psychological help. 
+
+
+The last type of incident involves three possible tasks: performing first-aid, transporting supplies or people, supporting by providing psychological help. In the demo's case, we will only handle the first two. To begin with, creating teams of people with medical knowledge provides emergency services with quick response units which provide help before the injured can be transported to a treatment point. What is more, these teams could also simply be sent to a local temporary treatment center to support professional staff. The second task, transportation, is associated with not only human resources, but also the possession of a vehicle. However, the idea behind this extends beyond simple taxi service: person with a vehicle could be given support errands around the city to support volunteer teams and centers with tools and extra man-power. If needed, the driver could also be instructed to join the effort of a team instead of continuing on transport task.
 
