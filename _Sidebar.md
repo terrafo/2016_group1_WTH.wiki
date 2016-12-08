@@ -1,5 +1,6 @@
 ###[Home](https://github.com/terrafo/GEO1005_group1_WTH/wiki)
 ###[Concept](https://github.com/terrafo/GEO1005_group1_WTH/wiki/Concept)
-###[Use cases](https://github.com/terrafo/GEO1005_group1_WTH/wiki/Use-cases)
+###[Scenarios](https://github.com/terrafo/GEO1005_group1_WTH/wiki/Use-cases)
+###[Use case](https://github.com/terrafo/2016_group1_WTH/wiki/Use-case)
 ###[Classes and input](https://github.com/terrafo/GEO1005_group1_WTH/wiki/Classes-and-input)
 ###[Authors](https://github.com/terrafo/GEO1005_group1_WTH/wiki/Authors)
