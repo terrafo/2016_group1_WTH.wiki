@@ -5,4 +5,4 @@
 ###[4. Data component](https://github.com/terrafo/GEO1005_group1_WTH/wiki/Classes-and-input)
 ###5. Analysis component
 ###6. Visualization component
-###[Authors](https://github.com/terrafo/GEO1005_group1_WTH/wiki/Authors)
+###[7. Authors](https://github.com/terrafo/GEO1005_group1_WTH/wiki/Authors)
