@@ -1,6 +1,8 @@
-###[Home](https://github.com/terrafo/GEO1005_group1_WTH/wiki)
-###[Concept](https://github.com/terrafo/GEO1005_group1_WTH/wiki/Concept)
-###[Scenarios](https://github.com/terrafo/2016_group1_WTH/wiki/Scenario's)
-###[Use case](https://github.com/terrafo/2016_group1_WTH/wiki/Use-case)
-###[Classes and input](https://github.com/terrafo/GEO1005_group1_WTH/wiki/Classes-and-input)
+###[0. Home](https://github.com/terrafo/GEO1005_group1_WTH/wiki)
+###1. Quick start guide
+###[2. Concept](https://github.com/terrafo/GEO1005_group1_WTH/wiki/Concept)
+###[3. User case and experience](https://github.com/terrafo/2016_group1_WTH/wiki/Use-case)
+###[4. Data component](https://github.com/terrafo/GEO1005_group1_WTH/wiki/Classes-and-input)
+###5. Analysis component
+###6. Visualization component
 ###[Authors](https://github.com/terrafo/GEO1005_group1_WTH/wiki/Authors)
