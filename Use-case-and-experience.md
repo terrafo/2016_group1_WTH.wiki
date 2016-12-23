@@ -15,5 +15,5 @@ Below you can see a user experience (UX) flow with the situation described above
 _Click on the image to enlarge it._
 
 
-<a href="https://s24.postimg.org/gae8cx9wj/Asset_16.png">![alt text][1]</a>
-[1]: https://s24.postimg.org/gae8cx9wj/Asset_16.png
+<a href="https://s27.postimg.org/okt2cylb5/Asset_17.png>![alt text][1]</a>
+[1]:https://s27.postimg.org/okt2cylb5/Asset_17.png
