@@ -10,5 +10,5 @@ After some 2 hours the wind died down. Johan went outside to check the damage. T
 Maneuvering between the fallen branches and trash, he pushed forward to his target. He knew the route to the spot he had to reach, but in the distance he saw black smoke clouding the street. The phone buzzed again- "Change course, this road is obstructed". Clicking on it showed that Johan needed to go around 5 blocks. Slightly annoyed he swiveled to the perpendicular street. Three minutes later he and BlauweKat were throwing huge pieces of metal, bricks and whatnot in the barrow. Thankfully, BlauweKat thought to take some work gloves. The task was also rather clear: the street was completely blocked and they needed to make enough space for a fire truck to pass. A couple of minutes later Jelle123 and 9Muiser joined their cause. A quarter later, as they finished up with the task, they started hearing approaching sirens. While 4 fire trucks passed, each team member took a picture of the result. After this, BlauweKat directly went on to the next task, but Johan decided to go home. Enough of fun for today- he earned the lunch voucher anyway.
 ##User experience 
 Below you can see a user experience (UX) flow with the situation described above. Click on the image to enlarge.
-<a href="https://s30.postimg.org/67u1h0d8v/Asset_16.png">![alt text][1]</a>
-[1]: https://s30.postimg.org/67u1h0d8v/Asset_16.png
+<a href="https://s24.postimg.org/gae8cx9wj/Asset_16.png">![alt text][1]</a>
+[1]: https://s24.postimg.org/gae8cx9wj/Asset_16.png
