@@ -2,6 +2,7 @@
 
 Basic functionalities include:
 
-1. Sorting timed events
+1. Filtering events
 2. Tracking volunteers and forming groups
-3. Giving instructions prior and during event
+3. Giving instructions prior/during event
+4. Storing and displaying statistical productivity data
