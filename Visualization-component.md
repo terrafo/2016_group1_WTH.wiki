@@ -1,0 +1,1 @@
+In this section we will describe the visual components of the plugin.
