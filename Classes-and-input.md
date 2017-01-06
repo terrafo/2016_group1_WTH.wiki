@@ -13,7 +13,7 @@ Describe in specific terms the data component of the SDSS:
 
 
 ##Sources of data
-The data necessary for this SDSS can be split into 2 types: static and dynamic. Most of the latter data will be simulated, based on the needs that are described in the section about the UML scheme. The reason for this is that the emergency services in the Netherlands do not have protocols involving volunteers and overlaying their response matrix with the framework was beyond the scope of the course(e.g. [Red Cross](http://www.ifrc.org/PageFiles/91936/1207900_Volunteering-in-emergency.pdf), California). Moreover, we identified the selection procedureTherefore, we focused mainly on the functionality of the SDSS than the accuracy and realism of the situation.
+The data necessary for this SDSS can be split into 2 types: static and dynamic. Most of the latter data will be simulated, based on the needs that are described in the section about the UML scheme. The reason for this is that the emergency services in the Netherlands do not have protocols involving volunteers and overlaying their response matrix with the framework was beyond the scope of the course(e.g. [Red Cross](http://www.ifrc.org/PageFiles/91936/1207900_Volunteering-in-emergency.pdf), California). Moreover, we identified the selection procedure as a part Therefore, we focused mainly on the functionality of the SDSS than the accuracy and realism of the situation.
 
 ##UML
 ![UML Diagram]("")
