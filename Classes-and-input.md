@@ -4,7 +4,7 @@ Describe in specific terms the data component of the SDSS:
 
 * type of data used
 * data (structure) requirements
-* imput/output format
+* input/output format
 * functions created for data handling
 * other packages and functions used for data handling (if any)
 
