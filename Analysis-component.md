@@ -9,3 +9,8 @@ Describe in specific terms the analysis component of the SDSS:
 
 
 ***
+def find_nearest_path(self): nearest path function, based on Dijkstra algorithm
+def calculateRouteDijkstra(self, graph, from_point, to_point, impedance=0): Dijkstra algorithm
+
+* Is filter part analysis or visualization?
+
