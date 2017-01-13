@@ -1,3 +1,9 @@
+* Update diagrams of the user tasks flow (simple UX, week 1)
+* Remove the extensive UX (update)  
+
+***
+
+
 ##Story
 Johan, a student in TU Delft, still lives with his parents in Katendrecht, Rotterdam. During one of the rowdy evenings in the city one of his friends, Sjoerd, collapsed. If not for a volunteer, who appeared just a moment after the 112 call and did the heart massage, Sjoerd probably would have ended up with serious brain damage. That's why Johan joined the 'Willing to help', which called the volunteer to the scene. He might not be the one with the up to date CPR skills, but he wanted to see if anything he knew could help in the emergency situations. 
 
