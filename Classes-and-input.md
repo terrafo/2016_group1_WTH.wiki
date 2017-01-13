@@ -18,5 +18,8 @@ Most of the dynamic data will be simulated, based on the needs that are describe
 
 This lead to a conclusion, that we mainly focus on the functionality of the SDSS rather than the accuracy and realism of the situation.  
 
-##UML
+##Data structure
 ![UML Diagram]("")
+
+##Input/output format
+The input data is provided with this plugin is given in the form of ESRI shapefiles
