@@ -1,10 +1,6 @@
-* Concept: Kotryna (done)
-* User case/ Scenarios: Kotryna (done)
-* UI/UX: Kotryna (done)
-* Data model: Kotryna (draft)(done), Panos (finished version)(in progress)
-* Data for simulation: Panos (events + tools)(in progress), Kotryna (users/locations + skills)(in progress)
-* Visualization: Dimitris (in progress)
-* Analysis:  
-    1. Filtering: Kotryna (in progress)
-    2. Shortest path: generate the node map, algorithm, event weights
+* Concept: re-check before 17, 13:45
+* User case/ UX: re-check before 17, 13:45
+* Data model: text to be checked
+* Analysis: Dmitris (all coding done by him), text to finish before Friday
+* Visualization: Dimitris (in progress), Ai support (Kotryna), write text (Friday)
 
