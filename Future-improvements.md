@@ -1,0 +1,4 @@
+During the final week of the project we noticed multiple pointers that could have improved our SDSS:
+* Pop-up screens for important actions like cancelling or finishing an event
+* Sorting the event list by priority (not implemented due to the lack of time)
+* Implementing road blockage functionality both in the data and navigation (e.g. avoiding dangerous events or events blocking the road 100%)
