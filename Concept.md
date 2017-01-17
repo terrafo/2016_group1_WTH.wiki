@@ -16,9 +16,9 @@ The data necessary for the application can be split into 3 categories:
 
 1. Event (location, type, duration)
 2. Volunteered resource (location, tool, skill, willingness)
-(3. Topographic and weather information) 
+3. Geographic information (maps)
 
-The last element would only be necessary if we decide to also do accessibility tracking, which could benefit the volunteer safety and health issue mentioned in the introduction. Moreover, having the information about the resources, we can further increase the success possibility of an event by matching volunteers to their needs and skill levels. Lastly, the even information is the most crucial part of the application if we are to ensure safety and effectiveness of the volunteered resource. This will require us to study the emergency protocols currently used by Dutch emergency services and point out in which cases volunteers can be used without endangering their health and hindering the work of the professionals.
+The last element could not only be used for the visualization, but also for accessibility tracking. This could benefit the volunteer safety and health issue mentioned in the introduction, as it could navigate and avoid streets with events that are too dangerous to approach. This was not implemented in the final plugin release, but is a thing to consider if improvements were to take place. Moreover, having the information about the resources, we can further increase the success possibility of an event by matching volunteers to their needs and skill levels. Lastly, the even information is the most crucial part of the application if we are to ensure safety and effectiveness of the volunteered resource. This will require us to study the emergency protocols currently used by Dutch emergency services and point out in which cases volunteers can be used without endangering their health and hindering the work of the professionals.
 
 ##Output and goal
 The output of this project should be a mobile application mock-up, based on a plugin made in GIS. The goal of the SDSS is, on the one side, to help manage the volunteered resources and, on the other, try to encourage users to volunteer by gamifying the process.
