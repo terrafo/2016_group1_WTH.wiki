@@ -5,4 +5,4 @@
 * Tracking volunteered resources    
 * Facilitating formation of user teams    
 * Giving instructions prior/during event   
-* Storing and displaying statistical productivity data  (?)
+* Storing and displaying statistical data  (?)
