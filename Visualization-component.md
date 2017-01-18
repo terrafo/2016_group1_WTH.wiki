@@ -18,3 +18,4 @@ As discussed earlier, our SDSS strives for a character and aesthetics of a game.
 * Speed and response
 * Feedback
 
+## How to code it?
