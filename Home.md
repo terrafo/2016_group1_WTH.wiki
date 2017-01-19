@@ -4,5 +4,5 @@
 * Tracking volunteered resources   
 * Creating new events 
 * Facilitating formation of user teams    
-* Giving instructions prior/during event   
+* Giving instructions prior event   
 * Storing and displaying historical activity data
