@@ -11,10 +11,4 @@ Most of the input data provided with this plugin is given in the form of ESRI sh
 ## Custom events
 The designed SDSS also offers the user to create custom events and add them to all of the event queue. Since this data is added to the existing event list, it has to be of the same format. In other words, it has to have a location and time, and optionally description, name, and requirements: skills, tools and required amount of people. 
 
-## How to code it?
-Out of 43 functions described in the code, the following X help us handle the data:
-Load the system information (skills/tools): _line 868_ def load_system_data(self)
-Load the Shapefiles: _line 557_ def load_shapefiles(self):
-Take a layer and return a task dictionary task_d: _line 765_  def task_parser(self, layer)
-Take a list of strings and return a list of integers: _line 980_ def list_str2int(self, str_list)
 
