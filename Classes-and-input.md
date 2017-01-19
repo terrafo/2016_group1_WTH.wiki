@@ -10,4 +10,6 @@ Most of the input data provided with this plugin is given in the form of ESRI sh
 Regarding the UML below, the classes in our python script were actually dictionaries and lists generated from the shapefiles. Using classes would make the code more readable and would require less intricate code flow. 
 [![UML.png](https://s25.postimg.org/lzti0sjbj/UML.png)](https://postimg.org/image/vx4ituqx7/)
 
+##Custom events
 
+The designed SDSS also offers the user to create custom events and add them to all of the event queue. Since this data is added to the existing event list, it has to be of the same format. In other words, it has to have a location and time, and optionally description, name, and requirements: skills, tools and required amount of people.
