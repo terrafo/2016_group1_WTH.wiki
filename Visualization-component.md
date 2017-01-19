@@ -31,4 +31,4 @@ The discussed filtering function can be identified as a constraint: it limits th
 Nonetheless, we merely have 2 error messages, as they can become a great source of frustration. The same counts for the speed of loading. Therefore, as discussed in chapter "Data Component", we chose to use a raster file as the final base-map. To further counter negative feelings and keep the user motivation, he has to be able to get feedback. In WTH this is implemented in two forms: level/experience system and event history. To further increase the effects of these elements, one could consider either giving real-world rewards (e.g. discounts, free meals), adding activity streak functionality or making users compete between each other. 
 
 ## How to make it?
-FUNCTIONS explain qml, Anita Graser reference
+To start making this, you first have to define the interface in QtDesigner: in our case we had 4 levels of screens, with buttons and labels being in layer 4 (lowest)
