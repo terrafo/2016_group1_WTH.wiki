@@ -7,8 +7,9 @@ This lead to a conclusion, that we mainly focus on the functionality of the SDSS
 ##Input/output format
 Most of the input data provided with this plugin is given in the form of ESRI shapefiles. The generated data are stored in files named "user" and "Tasks" (both of point type), which both are connected to lists that define tools and skills. They define whether the user will be able to see the events on his screens and join them. The "Tasks" layer is the only layer the user is able to manipulate by adding events. However, it is important to note that all of this is stored in a temporary file and the changes will be deleted if you close the session. Furthermore, the base road network is also given in the Shapefile format, however the geometry is exploded. To simplify the snapping functions, all of the polylines had to be separated into single line segments. The preference for this format is that it allowed to use built in QGIS functions to simplify the coding process and also store the necessary attribute information. However, not all of the input was in .shp format: the shapefiles made from the OSM data (reliability discussed by [Hentschel](http://ieeexplore.ieee.org/document/5625092/), [Neis et al.](http://www.mdpi.com/1999-5903/4/1/1/htm)) have proven to be too slow and had to be translated into raster format. As user experience was a primary concern during the design process, this was also the reason we chose not to connect to PDOK rasters online: they were also too slow. 
 
-![UML Diagram](https://s23.postimg.org/fv4ky38zd/UML.png)
+[![UML.png](https://s25.postimg.org/lzti0sjbj/UML.png)](https://postimg.org/image/vx4ituqx7/)
 ## Custom events
+The designed SDSS also offers the user to create custom events and add them to all of the event queue. Since this data is added to the existing event list, it has to be of the same format. In other words, it has to have a location and time, and optionally description, name, and requirements: skills, tools and required amount of people. 
 
 ## How to code it?
 Out of 43 functions described in the code, the following X help us handle the data:
