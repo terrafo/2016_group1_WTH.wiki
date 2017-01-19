@@ -8,4 +8,4 @@
 ###[7. Future improvements](https://github.com/terrafo/2016_group1_WTH/wiki/Future-improvements)
 ###[8. Explanation of functions] (https://github.com/terrafo/2016_group1_WTH/wiki/Explanation-of-functions)
 ###[9. Authors](https://github.com/terrafo/GEO1005_group1_WTH/wiki/Authors)
-###[10. Literature]()
+###[10. Literature](https://github.com/terrafo/2016_group1_WTH/wiki/Literature)
