@@ -1,4 +1,13 @@
-Statisticts: 1358 lines of code, 43 self-defined functions, 13 used for data loading, 27 for visualization, 3 for analysis. 
+Statisticts: 1358 lines of code, 43 self-defined functions, 13 used for data loading, 27 for visualization, 3 for analysis. The imports:
+* from PyQt4 import QtCore, uic 
+* from PyQt4.QtGui import QWidget, QLabel, QHBoxLayout, QVBoxLayout, QDockWidget, QPixmap, QPushButton, QListWidgetItem,    QGridLayout  
+* from qgis.core import *  
+* from qgis.networkanalysis import *  
+* from qgis.gui import *  
+* import processing  
+* from datetime import datetime, timedelta  
+* import os  
+
 ##Data loading
 **New event location placement on the shapefile, translates the cursor coordinates to geographic coordinates, distance to nearest hub (processing library)**  
 def place_new_event(self, args):  
