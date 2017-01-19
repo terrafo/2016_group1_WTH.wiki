@@ -1,13 +1,5 @@
-In this chapter we will discuss the most important algorithms used to help the user to make a decision. First we
-##Algorithms
-Describe the rationale behind the choice of analysis methods for the given scenario.
-##Workflow
-Describe in specific terms the analysis component of the SDSS:
-##How to code it?
-We use the functions provided by "qgis.networkanalysis" library
-def find_nearest_path(self): nearest path function, based on Dijkstra algorithm  
-Draw the path on the screen: _line _ def draw_route(self, path, ref_lay):
-def calculateRouteDijkstra(self, graph, from_point, to_point, impedance=0): Dijkstra algorithm  
-qgis: distancetonearesthub (): snapping event to Road network geometry  
+The analysis that is performed by WTH SDSS focusses on the shortest path path function, which helps user navigate from it's current location to the task which he chooses to perform. If the choice changes, the route is recalculated and the user changes path. This movement is simulated by assessing the expected walking speed and splitting the path into points which are shown/hidden as the time progresses (same principle as Anita Graser's [Time Manager plugin](https://anitagraser.com/projects/time-manager/)). The actual calculation of the path is implemented with the help of the Dijkstra function from the QGIS Network Analysis library. To further improve this component, one might consider implementing  dynamic path changing (possibly using the principles described by Wang and Zlatanova, 2014). In other words, as described in the use case, the route of the user could be recalculated, if the system detects a danger or blockage on his path (e.g. the graph network changes). All in all, the analysis component of WTH is there to support one of the primary concerns of volunteer management: ensuring the safety of the people. 
+
+
 
 
