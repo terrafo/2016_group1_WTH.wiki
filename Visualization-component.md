@@ -14,12 +14,13 @@ First reason for this is the seek for excitement. Second - that the map-canvas w
   
 ## Events and recognition
 According to Lidwell et al. (2003, p. 152), pictures are easier to recognize than words. On top of that, quite some of them, icons, are used so often in user interfaces, that their function is immediately recognized. Due to this fact, majority of the icons used in WTH are actually re-used (below: _2-3: GoogleMaps, 4-5: Android Default, 1&7: edited GoogleMaps_). However, the only icon(6) that is new for the user is constantly repeated as it is also the logo of the app: it represents the "Team Screen".
-[![Asset 29 1.png](https://s25.postimg.org/vpcajlqkv/Asset_29_1.png)](https://postimg.org/image/4ridhv5xn/)
+[![Asset 29 1.png](https://s25.postimg.org/vpcajlqkv/Asset_29_1.png)](https://postimg.org/image/4ridhv5xn/)  
 With this we hope to increase the response time. Despite that effort, the biggest factor in reaction time is actually dependent of Hick's Law. This concept proposes that the more options there are, the more time it will take to decide. This is very relevant in massive catastrophes, where the amount of events could be too much to handle. To solve this, we propose sorting events in the principle of reverse pyramid. For this we use the priority attribute: this in the final interface is represented in a color scheme red-orange-green, with red as the most important. To fully make use of this, we should also sort events in the "Event List" by priority. This was not implemented due to the lack of time. Another improvement to reduce the number of events shown is to limit the event amount (selecting the most important first). But finally, to really make this application effective, we should make use of the filters which would be based on the tool/skills compatibility and travel time restrictions. The basis for this can be already be seen in the data we generated, but the final implementation did not happen as we ran out of time.
 
 ## Interacting
+
 * Confirmation (do you really want to do this?)
-* Constraint (filtering)
+* Constraint (on making events)
 * Errors (what is wrong and how to fix it)
 * Speed and response
 * Feedback
