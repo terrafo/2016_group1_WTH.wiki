@@ -1,6 +1,6 @@
 # Storm scenario
 ## Introduction
-The inspiration for the SDSS which we are designing comes from real-time, real-world role-playing games. As of any this type of games, the user is encouraged to perform quests/tasks and training. However the push to perform in the case of our SDSS is not a will to progress in a story-line, but an urge to volunteer (Fernandez, Barbera and van Dorp, 2006). However, in disaster situations volunteering can actually be very problematic. As Fernandez et al.(2006) note, there are 3 issues that have to be handled:
+The inspiration for the SDSS which we are designing comes from real-time, real-world role-playing games. As with any game of this type, the user is encouraged to perform quests/tasks and training. However the push to perform in the case of our SDSS is not a will to progress in a story-line, but an urge to volunteer (Fernandez, Barbera and van Dorp, 2006). However, in disaster situations volunteering can actually be very problematic. As Fernandez et al.(2006) note, there are 3 issues that have to be handled:
 
 1. Volunteer Response will occur regardless of a request for their assistance    
 2. Matching volunteers to needs    
@@ -9,7 +9,7 @@ The inspiration for the SDSS which we are designing comes from real-time, real-w
 With the SDSS that we will develop in the 10 following weeks, we will tackle these problems and also identify elements which are necessary to have a working application, focusing on incorporating all types of volunteers in the disaster relief process. 
 
 ##Stakeholders
-As noted in the introduction, the end product will focus on a volunteer. However, the goal of it is to decrease of low-risk task load on the emergency services, so the disaster relief process is sped up. With this in mind, we make a hypothesis that they will be interested in providing enough data and information to the application.
+As noted in the introduction, the end product will focus on a volunteer. However, the goal of it is to decrease the load of low-risk tasks on the emergency services, so the disaster relief process is sped up. With this in mind, we make a hypothesis that they will be interested in providing enough data and information to the application.
 
 ##Input
 The data necessary for the application can be split into 3 categories:
