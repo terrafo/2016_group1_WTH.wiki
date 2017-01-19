@@ -1,4 +1,4 @@
-Introduction: where and why?  
+This chapter will handle the rationalle behind the data used for the WTH. At first we will discuss the sources and logic behind the data, then focus on the input/output formats, supported by the UML diagram. For the last we will explain how we imported, handled and shown the results, by referring to the python script "wth_clockwidget".
 ##Sources and type of data
 The data necessary for this SDSS can be split into 2 types: static and dynamic. Static data in our case refers to predefined skill and tool lists, and all the geographic data. Most of the dynamic data will be simulated, based on the needs that are described in the sections about analysis and visualization. In other words, all of this data we base on the necessity to calculate or show specific aspects of the simulated situation. The reason for this is that the emergency services in the Netherlands do not have protocols involving volunteers and overlaying their response matrix with the framework was beyond the scope of the course(e.g. [Red Cross](http://www.ifrc.org/PageFiles/91936/1207900_Volunteering-in-emergency.pdf)). Due to this, the 'provided'event information is only tailored to the needs of the current plugin functionality. Consequently, events added by the user are also given in the same form.
 
@@ -11,4 +11,9 @@ Most of the input data provided with this plugin is given in the form of ESRI sh
 ## Custom events
 
 ## How to code it?
-FUNCTIONS
+Out of 43 functions described in the code, the following X help us handle the data:
+Load the system information (skills/tools): _line 868_ def load_system_data(self)
+Load the Shapefiles: _line 557_ def load_shapefiles(self):
+Take a layer and return a task dictionary task_d: _line 765_  def task_parser(self, layer)
+Take a list of strings and return a list of integers: _line 980_ def list_str2int(self, str_list)
+
