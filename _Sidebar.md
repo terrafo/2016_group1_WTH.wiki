@@ -6,5 +6,5 @@
 ###[5. Analysis component](https://github.com/terrafo/2016_group1_WTH/wiki/Analysis-component)
 ###[6. Visualization component](https://github.com/terrafo/2016_group1_WTH/wiki/Visualization-component)
 ###[7. Future improvements](https://github.com/terrafo/2016_group1_WTH/wiki/Future-improvements)
-###[8. Function explanation] ()
+###[8. Explanation pf functions] (https://github.com/terrafo/2016_group1_WTH/wiki/Function-explanations)
 ###[9. Authors](https://github.com/terrafo/GEO1005_group1_WTH/wiki/Authors)
