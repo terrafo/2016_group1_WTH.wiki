@@ -1,9 +1,3 @@
-* Update diagrams of the user tasks flow (simple UX, week 1)
-* Remove the extensive UX (update)  
-
-***
-
-
 ##Story
 Johan, a student in TU Delft, still lives with his parents in Katendrecht, Rotterdam. During one of the rowdy evenings in the city one of his friends, Sjoerd, collapsed. If not for a volunteer, who appeared just a moment after the 112 call and did the heart massage, Sjoerd probably would have ended up with serious brain damage. That's why Johan joined the 'Willing to help', which called the volunteer to the scene. He might not be the one with the up to date CPR skills, but he wanted to see if anything he knew could help in the emergency situations. 
 
@@ -15,12 +9,17 @@ After some 2 hours the wind died down. Johan went outside to check the damage. T
 
 Maneuvering between the fallen branches and trash, he pushed forward to his target. He knew the route to the spot he had to reach, but in the distance he saw black smoke clouding the street. The phone buzzed again- "Change course, this road is obstructed". Clicking on it showed that Johan needed to go around 5 blocks. Slightly annoyed he swiveled to the perpendicular street. Three minutes later he and BlauweKat were throwing huge pieces of metal, bricks and whatnot in the barrow. Thankfully, BlauweKat thought to take some work gloves. The task was also rather clear: the street was completely blocked and they needed to make enough space for a fire truck to pass. A couple of minutes later Jelle123 and 9Muiser joined their cause. A quarter later, as they finished up with the task, they started hearing approaching sirens. While 4 fire trucks passed, each team member took a picture of the result. After this, BlauweKat directly went on to the next task, but Johan decided to go home. Enough of fun for today- he earned the lunch voucher anyway.
 ##User experience 
-Below you can see a user experience (UX) flow, which can also be applicable to the situation described above.
+Below you can see a user experience (UX) flow, which can also be applicable to the situation described above. Afterwards, conceptual user interface flow is shown. Keep in mind that the final interface differs from it.
 
 
 _Click on the image to enlarge it._
 
 
-<a href="https://s27.postimg.org/j7tp8inyr/Asset_2.png">![alt text][1]</a>
+<a href="https://s27.postimg.org/j7tp8inyr/Asset_2.png">![UX/scheme][1]</a>
 [1]:https://s27.postimg.org/j7tp8inyr/Asset_2.png
 
+
+_Final proposal for the user interface UX flow, corresponding to the use case. Final version of the SDSS differs from it (click to enlarge it)_ 
+
+<a href="https://s25.postimg.org/lm1csodzj/image.png">![UX/interface][2]</a>
+[2]:https://s25.postimg.org/lm1csodzj/image.png
